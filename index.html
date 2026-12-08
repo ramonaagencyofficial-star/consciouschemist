@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramona × Conscious Chemist | The Honest Shelf</title>
+<meta name="description" content="A barter creator campaign for Conscious Chemist that builds a market perception, not just a pile of reels. Proposed by Ramona.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#378FE9;
+    --blue-deep:#1F6FC4;
+    --teal:#143039;
+    --teal-soft:#5C7279;
+    --ink:#171717;
+    --tint:#EEF5FD;
+    --tint-2:#F6F9FC;
+    --line:#DCE6EF;
+    --white:#FFFFFF;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Montserrat,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+  a{color:var(--blue-deep)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  section{padding:96px 0}
+  .eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+  h1,h2,h3{color:var(--teal);line-height:1.15;letter-spacing:-.01em}
+  h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin:14px 0 20px}
+  h3{font-size:19px;font-weight:700;margin-bottom:8px}
+  p.lead{font-size:19px;color:var(--teal-soft);max-width:760px}
+  .muted{color:var(--teal-soft)}
+  .small{font-size:13px}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .lockup{font-weight:800;color:var(--teal);letter-spacing:.02em;font-size:15px}
+  .lockup span{color:var(--blue);margin:0 6px}
+  .navlinks{display:flex;gap:24px;font-size:13px;font-weight:600}
+  .navlinks a{color:var(--teal);text-decoration:none}
+  .navlinks a:hover{color:var(--blue)}
+  @media(max-width:820px){.navlinks{display:none}}
+
+  /* hero */
+  .hero{background:linear-gradient(160deg,var(--tint) 0%,#fff 60%);padding:88px 0 96px;position:relative;overflow:hidden}
+  .hero:after{content:"";position:absolute;right:-160px;top:-120px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(55,143,233,.18),rgba(55,143,233,0) 70%)}
+  .pill{display:inline-flex;align-items:center;gap:8px;background:var(--teal);color:#fff;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;border-radius:999px}
+  .pill i{width:8px;height:8px;border-radius:50%;background:#5BE38A;display:inline-block}
+  .hero h1{font-size:clamp(44px,7vw,84px);font-weight:800;margin:26px 0 18px;letter-spacing:-.025em}
+  .hero h1 em{font-style:normal;color:var(--blue)}
+  .hero p.lead{font-size:21px}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;min-width:170px}
+  .chip b{display:block;color:var(--teal);font-size:20px}
+  .chip span{font-size:12px;color:var(--teal-soft);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+
+  /* insight */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  @media(max-width:860px){.split{grid-template-columns:1fr;gap:32px}}
+  .quote{border-left:4px solid var(--blue);padding:6px 0 6px 22px;font-size:24px;font-weight:700;color:var(--teal);line-height:1.35}
+  .quote small{display:block;font-size:13px;font-weight:600;color:var(--teal-soft);margin-top:10px}
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+  @media(max-width:700px){.compare{grid-template-columns:1fr}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
+  .card.dim{background:var(--tint-2)}
+  .card.bright{border:2px solid var(--blue);box-shadow:0 10px 30px rgba(55,143,233,.12)}
+  .card ul{list-style:none;margin-top:12px}
+  .card li{padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+  .card li:first-child{border-top:0}
+  .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--tint);color:var(--blue-deep);margin-bottom:10px}
+  .tag.grey{background:#ECEFF1;color:var(--teal-soft)}
+
+  /* idea */
+  .idea{background:var(--teal);color:#fff}
+  .idea h2,.idea h3{color:#fff}
+  .idea .eyebrow{color:#8EC2F7}
+  .idea p.lead{color:#C7D6DB}
+  .bigline{font-size:clamp(26px,3.4vw,38px);font-weight:800;line-height:1.25;margin:36px 0 8px;color:#fff}
+  .bigline em{font-style:normal;color:#8EC2F7}
+  .acts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+  @media(max-width:900px){.acts{grid-template-columns:1fr}}
+  .act{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:28px}
+  .act .num{font-size:13px;font-weight:700;color:#8EC2F7;letter-spacing:.12em;text-transform:uppercase}
+  .act h3{font-size:24px;margin:8px 0 4px}
+  .act .when{font-size:13px;color:#9FB4BB;font-weight:600;margin-bottom:14px}
+  .act p{color:#DCE6EA;font-size:15px}
+  .act .fmt{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.14);font-size:13px;color:#B9CBD1}
+  .act .fmt b{color:#fff}
+  .note{font-size:13px;color:#9FB4BB;margin-top:22px}
+
+  /* swap table */
+  table{width:100%;border-collapse:collapse;margin-top:32px;font-size:15px}
+  th{text-align:left;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-soft);padding:12px 14px;border-bottom:2px solid var(--teal)}
+  td{padding:16px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  td:first-child{font-weight:700;color:var(--teal);white-space:nowrap}
+  .tablewrap{overflow-x:auto}
+
+  /* brief */
+  .brief{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+  @media(max-width:860px){.brief{grid-template-columns:1fr}}
+  .brief .card h3{display:flex;align-items:center;gap:10px}
+  .dot{width:28px;height:28px;border-radius:8px;background:var(--tint);color:var(--blue-deep);display:inline-flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;flex:none}
+
+  /* system */
+  .system{background:var(--tint-2)}
+  .funnel{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:40px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}
+  @media(max-width:860px){.funnel{grid-template-columns:1fr 1fr}}
+  .stage{padding:24px;border-right:1px solid var(--line)}
+  .stage:last-child{border-right:0}
+  .stage .k{font-size:12px;font-weight:700;color:var(--blue);letter-spacing:.12em;text-transform:uppercase}
+  .stage b{display:block;font-size:18px;color:var(--teal);margin:6px 0}
+  .stage p{font-size:14px;color:var(--teal-soft)}
+  .factors{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+  @media(max-width:900px){.factors{grid-template-columns:1fr 1fr}}
+  @media(max-width:600px){.factors{grid-template-columns:1fr}}
+  .factor{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+  .factor .w{float:right;font-size:12px;font-weight:700;color:var(--blue-deep);background:var(--tint);padding:3px 9px;border-radius:999px}
+  .factor h3{font-size:16px;padding-right:56px}
+  .factor p{font-size:14px;color:var(--teal-soft)}
+  .factor.cc{border:2px solid var(--blue)}
+  .rules{margin-top:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:860px){.rules{grid-template-columns:1fr}}
+  .rule{border-top:3px solid var(--teal);padding-top:14px}
+  .rule b{color:var(--teal)}
+  .rule p{font-size:14px;color:var(--teal-soft);margin-top:4px}
+
+  /* perception */
+  .outcomes{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+  @media(max-width:900px){.outcomes{grid-template-columns:1fr 1fr}}
+  .outcome{background:var(--tint);border-radius:14px;padding:22px}
+  .outcome b{display:block;color:var(--teal);font-size:16px;margin-bottom:6px}
+  .outcome p{font-size:14px;color:var(--teal-soft)}
+
+  /* timeline */
+  .timeline{margin-top:40px;position:relative}
+  .tl{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+  .tl:last-child{border-bottom:1px solid var(--line)}
+  @media(max-width:640px){.tl{grid-template-columns:1fr;gap:6px}}
+  .tl .d{font-weight:800;color:var(--blue)}
+  .tl h3{font-size:17px;margin-bottom:4px}
+  .tl p{font-size:15px;color:var(--teal-soft)}
+
+  /* honesty + cta */
+  .honest{background:var(--tint)}
+  .honest .box{background:#fff;border-radius:20px;padding:44px;border:1px solid var(--line);max-width:860px}
+  .cta{background:var(--blue);color:#fff;text-align:center}
+  .cta h2{color:#fff}
+  .cta p{color:#E6F1FD;font-size:18px;max-width:640px;margin:0 auto}
+  .btn{display:inline-block;margin-top:30px;background:#fff;color:var(--teal);font-weight:800;text-decoration:none;padding:16px 30px;border-radius:999px;font-size:16px}
+  .btn:hover{background:var(--teal);color:#fff}
+  footer{padding:28px 0;font-size:12px;color:var(--teal-soft);border-top:1px solid var(--line)}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="lockup">RAMONA<span>×</span>CONSCIOUS CHEMIST</div>
+    <div class="navlinks">
+      <a href="#insight">The insight</a>
+      <a href="#idea">The idea</a>
+      <a href="#creators">How we pick creators</a>
+      <a href="#start">Start date</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="pill"><i></i> Ready to start this week</span>
+    <h1>The Honest <em>Shelf.</em></h1>
+    <p class="lead">A barter creator campaign for Conscious Chemist that builds one belief in people's minds: <b>Conscious Chemist is the brand that tells you what's really in the bottle.</b> Every creator says the same thing in their own voice, so 25 posts add up to one message.</p>
+    <div class="meta">
+      <div class="chip"><span>Model</span><b>Barter</b></div>
+      <div class="chip"><span>Creators</span><b>~25, in 3 acts</b></div>
+      <div class="chip"><span>Duration</span><b>4 weeks</b></div>
+      <div class="chip"><span>Goal</span><b>Brand perception</b></div>
+    </div>
+  </div>
+</header>
+
+<section id="insight">
+  <div class="wrap">
+    <div class="eyebrow">01 · What we noticed</div>
+    <div class="split">
+      <div>
+        <h2>You already have the strongest point of view in the category.</h2>
+        <p class="lead">Most skincare brands still quietly lean on "natural" and "chemical-free". Conscious Chemist walked onto Shark Tank India and said the opposite out loud.</p>
+      </div>
+      <div>
+        <p class="quote">"Chemicals achche hain."<small>Conscious Chemist on Shark Tank India, Season 3, and the idea behind "Honest. Tested. Trusted."</small></p>
+        <p class="muted" style="margin-top:22px">That's a belief, not a product feature, and it can be owned. But every active-led brand now talks about niacinamide and retinol, so the belief has to show up in creator content again and again. Otherwise it fades into "another serum brand".</p>
+      </div>
+    </div>
+
+    <div class="compare">
+      <div class="card dim">
+        <span class="tag grey">How barter usually goes</span>
+        <h3>Send product, hope for a reel</h3>
+        <ul>
+          <li>Each creator picks a random product and angle</li>
+          <li>The content is mostly unboxings and "comment for the link"</li>
+          <li>You get posts, but no shared story connects them</li>
+          <li>People remember the creator, not why they should pick Conscious Chemist</li>
+        </ul>
+      </div>
+      <div class="card bright">
+        <span class="tag">How The Honest Shelf works</span>
+        <h3>One format, one belief, many voices</h3>
+        <ul>
+          <li>Every creator gets the same format and three key messages</li>
+          <li>Products are matched to each creator's own skin or hair concern</li>
+          <li>Content runs in waves that build on each other</li>
+          <li>Each post adds to one perception: honest, label-first skincare</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="idea" class="idea">
+  <div class="wrap">
+    <div class="eyebrow">02 · The campaign idea</div>
+    <h2>The Honest Shelf</h2>
+    <p class="lead">Creators open their real bathroom shelf on camera and read the labels. They call out the "natural = safe" myths they once believed, then swap one product for a Conscious Chemist active that matches a concern they actually have. Then they show what happened, honestly.</p>
+    <p class="bigline">People don't just see a product.<br>They learn to <em>read a label</em>, and they learn who taught them.</p>
+
+    <div class="acts">
+      <div class="act">
+        <div class="num">Act 1</div>
+        <h3>The Audit</h3>
+        <div class="when">Week 1 · ~8 creators</div>
+        <p>Creators go through their own shelf product by product: what's in it, what the label claims, and what they got wrong about "chemical-free". This starts the conversation and gives the category a villain: the vague label.</p>
+        <div class="fmt"><b>Format:</b> Reel. "I read every label on my shelf. Here's what I found." Stories with a poll: "Which one would you keep?"</div>
+      </div>
+      <div class="act">
+        <div class="num">Act 2</div>
+        <h3>The Swap</h3>
+        <div class="when">Weeks 1 to 4 · ~12 creators</div>
+        <p>Each creator replaces one product with the Conscious Chemist active for their real concern, then keeps a dated diary. If something didn't change, they say so. Honest diaries are more believable than perfect results.</p>
+        <div class="fmt"><b>Format:</b> Day 1 Reel, a mid-point Story check-in, and a final Reel comparing the start and the end.</div>
+      </div>
+      <div class="act">
+        <div class="num">Act 3</div>
+        <h3>The Verdict</h3>
+        <div class="when">Week 4 · ~5 creators</div>
+        <p>Ingredient-literate creators reply to the most common questions from Acts 1 and 2. They explain why an active works and how to read a Conscious Chemist label. The campaign ends by teaching, not selling.</p>
+        <div class="fmt"><b>Format:</b> Reply-to-comment Reels, carousels ("How to read an actives label") and Story Q&As.</div>
+      </div>
+    </div>
+    <p class="note">Creator numbers and timings are a starting point. We'd adjust them to your product priorities and stock.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">03 · Built around the concern, not the product</div>
+    <h2>Every swap starts with a real problem.</h2>
+    <p class="lead">We match each creator to one of your shop-by-concern routes. Their audience sees a genuine fix for a problem the creator actually has, not a product placed in a random routine.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Concern</th><th>Product for the swap</th><th>The creator we'd look for</th></tr></thead>
+        <tbody>
+          <tr><td>Breakouts</td><td>Acne Spot Corrector Gel · Microneedle Acne Patches</td><td>Talks openly about active acne, shows her bare skin, gets "what do you use?" comments</td></tr>
+          <tr><td>Blackheads &amp; texture</td><td>Blackhead Melting Water</td><td>Does close-up skin texture content and has tried strips and scrubs before</td></tr>
+          <tr><td>First signs of ageing</td><td>Defender Multi Peptide Retinol Night Cream</td><td>Late 20s to 30s, new to retinol, unsure where to begin: your "beginner friendly" story</td></tr>
+          <tr><td>Dark spots &amp; tan</td><td>Trubiom Pigmentation Corrector · Berry Bright Sunscreen</td><td>Outdoor commuter or college creator who already talks about sun and tan</td></tr>
+          <tr><td>Hair fall</td><td>Anti-Hairfall Shampoo · Hair Growth Serum</td><td>Hostel or hard-water city creator; your "hard-water safe" claim fits her life</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="brief">
+      <div class="card"><h3><span class="dot">1</span>The objective</h3><p class="muted">Make Conscious Chemist the brand people think of when they think "honest labels" and "actives explained".</p></div>
+      <div class="card"><h3><span class="dot">2</span>Three key messages</h3><p class="muted">Read the label, not the marketing. Good chemistry is tested chemistry. Pick an active for your concern, not for the trend.</p></div>
+      <div class="card"><h3><span class="dot">3</span>Creative freedom</h3><p class="muted">One page per creator: the objective, the key messages and the must-covers. Everything else stays in the creator's own style.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="creators" class="system">
+  <div class="wrap">
+    <div class="eyebrow">04 · How Ramona picks creators</div>
+    <h2>A system that vets creators before you ever see them.</h2>
+    <p class="lead">Barter only works if the creators are worth the product. Ramona runs every creator through the same vetting process and scores them before they reach a shortlist. You see the reasoning behind each pick, not just a follower count.</p>
+
+    <div class="funnel">
+      <div class="stage"><div class="k">Discover</div><b>Find</b><p>From public sources: creators already posting about skin and hair concerns, in the languages and cities your buyers live in.</p></div>
+      <div class="stage"><div class="k">Vet</div><b>Qualify</b><p>Each creator must pass minimum thresholds for engagement, reach, recent posting, brand safety and audience location.</p></div>
+      <div class="stage"><div class="k">Score</div><b>Rank</b><p>A quality score out of 100, with a written note on why. Where we have no evidence for a factor, we don't score it.</p></div>
+      <div class="stage"><div class="k">Match</div><b>Shortlist</b><p>The best fits for the brief, matched by concern, format and tone, go to you for approval.</p></div>
+    </div>
+
+    <div class="factors">
+      <div class="factor"><span class="w">25 pts</span><h3>Engagement against her tier</h3><p>We compare each creator with others her size, not with a flat industry average. A 20k creator is never judged against a 500k one.</p></div>
+      <div class="factor"><span class="w">20 pts</span><h3>Views compared with followers</h3><p>Are people actually watching? Recent Reel views divided by followers shows whether her audience is still active.</p></div>
+      <div class="factor"><span class="w">15 pts</span><h3>Content quality &amp; authority</h3><p>Clear expertise and good production. We read the comments: real questions about her routine count, emoji spam doesn't.</p></div>
+      <div class="factor"><span class="w">10 pts</span><h3>Consistency</h3><p>She has to have posted recently and regularly. Creators who post once a month aren't reliable for a timed campaign.</p></div>
+      <div class="factor"><span class="w">10 pts</span><h3>Healthy growth</h3><p>We check follower history for sudden jumps that no viral post explains, which is a sign of bought followers.</p></div>
+      <div class="factor"><span class="w">10 pts</span><h3>Sponsored density</h3><p>If every other post is an ad, her recommendation means less. We favour creators whose feed is mostly her own content.</p></div>
+      <div class="factor"><span class="w">10 pts</span><h3>Audience fit</h3><p>What share of her audience is in India, and in which cities, so the people who see the content can actually buy it.</p></div>
+      <div class="factor cc"><span class="w">For you</span><h3>Concern match</h3><p>For The Honest Shelf, a creator has to have the concern she's swapping for, and she has to have already talked about it publicly.</p></div>
+      <div class="factor cc"><span class="w">For you</span><h3>Label literacy</h3><p>For Act 3, we look for creators who already explain ingredients accurately and don't overclaim.</p></div>
+    </div>
+
+    <div class="rules">
+      <div class="rule"><b>Brand safety, every time</b><p>We review each creator's recent content for anything you wouldn't want next to your name before she's shortlisted.</p></div>
+      <div class="rule"><b>Every number has a source</b><p>Metrics come from public platform data or from the creator herself. We never guess or make up a figure.</p></div>
+      <div class="rule"><b>You approve every name</b><p>You see each creator's profile, score and the reason she was picked. Nobody is contacted on your behalf without your yes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">05 · What success looks like</div>
+    <h2>We measure the perception, not just the posts.</h2>
+    <p class="lead">Barter campaigns are often judged on the number of posts. We'd report on whether the belief is landing, and which creators are worth a second, paid round.</p>
+    <div class="outcomes">
+      <div class="outcome"><b>Saves &amp; shares</b><p>The clearest sign that people found the content useful, not just entertaining.</p></div>
+      <div class="outcome"><b>What comments say</b><p>We sort comments by theme: questions about ingredients and "which one for me?" mean the belief is landing.</p></div>
+      <div class="outcome"><b>Clicks &amp; codes</b><p>Link clicks and creator codes where you use them, to tie the content to buying.</p></div>
+      <div class="outcome"><b>Creators to keep</b><p>A ranked list of who performed and whose audience responded, so your next round starts with them.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <div class="eyebrow">06 · Start date</div>
+    <h2>We can start the day you say yes.</h2>
+    <p class="lead">Here are the six weeks from your reply to the final report.</p>
+    <div class="timeline">
+      <div class="tl"><div class="d">Days 1–2</div><div><h3>Lock the brief</h3><p>A 20-minute call or a short email thread to confirm the products, concerns, stock for barter and any claims creators must or mustn't make.</p></div></div>
+      <div class="tl"><div class="d">Days 3–5</div><div><h3>Shortlist for your approval</h3><p>Vetted creators for each act, with each one's score, concern match and why we picked her. You approve, swap or cut names.</p></div></div>
+      <div class="tl"><div class="d">Week 2</div><div><h3>Outreach, briefs, dispatch</h3><p>We confirm creators, send the one-page briefs, collect addresses for your dispatch team and review drafts before they go live.</p></div></div>
+      <div class="tl"><div class="d">Weeks 2–5</div><div><h3>The three acts go live</h3><p>The Audit, then The Swap diaries, then The Verdict. We track every post and follow up on delays so you never have to.</p></div></div>
+      <div class="tl"><div class="d">Week 6</div><div><h3>Report &amp; creators to keep</h3><p>What landed, what the comments say, and the creators worth bringing back.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="honest">
+  <div class="wrap">
+    <div class="box">
+      <div class="eyebrow">A note, in the spirit of honest labels</div>
+      <h2 style="font-size:32px">We're a new agency, and we won't pretend otherwise.</h2>
+      <p class="muted" style="font-size:17px">Ramona doesn't have case studies to show you yet, and we won't borrow anyone else's. What we can show you is how we think: a campaign built around your belief, and a creator-vetting system that's already running. Give us a first wave and judge us on it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Shall we fill the first shelf?</h2>
+    <p>Reply to the email this link came with, and we'll send the first creator shortlist this week.</p>
+    <a class="btn" href="mailto:ramonaagencyofficial@gmail.com?subject=The%20Honest%20Shelf%20%E2%80%94%20let%27s%20start">Email Ramona</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Prepared by Ramona for Conscious Chemist · December 2026</span>
+    <span>Ramona · Make your own moment · ramonaagencyofficial@gmail.com</span>
+  </div>
+</footer>
+
+</body>
+</html>
